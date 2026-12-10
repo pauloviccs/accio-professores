@@ -1,0 +1,6 @@
+{
+  "name": "ACCIO Roleplay — Sistema Docente de Hogwarts",
+  "description": "Sistema dinâmico de organização acadêmica para professores de Hogwarts na ACCIO Roleplay, com todas as matérias canônicas, turmas, anos letivos, grade semanal e gestão de alunos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

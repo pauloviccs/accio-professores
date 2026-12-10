@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-accio-canvas: #0A0808;
+  --color-accio-surface: #141010;
+  --color-accio-elevated: #1B1515;
+  --color-accio-border: #282020;
+  --color-accio-border-strong: #3A2E2E;
+  --color-accio-burgundy: #2B080A;
+  --color-accio-copper: #9E4F1C;
+  --color-accio-gold: #D89B35;
+  --color-accio-light-gold: #F5D276;
+  --color-accio-parchment: #F4EFE6;
+  --color-accio-stone: #A6988C;
+}
+
+@layer base {
+  html {
+    background-color: #0A0808;
+    color: #F4EFE6;
+    font-family: var(--font-sans);
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom refined dark scrollbar matching ACCIO obsidian & copper */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2C2222;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9E4F1C;
+}
